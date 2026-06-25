@@ -1,1 +1,0 @@
-bot_token = "MTUxOTY0MDI0NTc0OTAyNjgzNw.Gi5fa9.EBzl_AcWgF7XuIpmBTqjduigHHslTtyXW1NEOc"
