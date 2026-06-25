@@ -11,7 +11,7 @@ TOKEN = os.getenv("TOKEN")
 intents = discord.Intents.default()
 bot = commands.Bot(command_prefix="!", intents=intents)
 
-DB_NAME = "schedules.db"
+DB_NAME = "/data/schedules.db"
 
 OREGON_TIMEZONE = "America/Los_Angeles"  # Oregon
 TEXAS_TIMEZONE = "America/Chicago"  # Texas
