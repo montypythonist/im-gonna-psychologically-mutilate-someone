@@ -4,8 +4,9 @@ from discord import app_commands
 import aiosqlite
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
+import os
 
-TOKEN = "MTUxOTY0MDI0NTc0OTAyNjgzNw.Gi5fa9.EBzl_AcWgF7XuIpmBTqjduigHHslTtyXW1NEOc"
+TOKEN = os.getenv("TOKEN")
 
 intents = discord.Intents.default()
 bot = commands.Bot(command_prefix="!", intents=intents)
